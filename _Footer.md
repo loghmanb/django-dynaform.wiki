@@ -1,0 +1,1 @@
+All rights reserved for [Loghman Barari](https://www.linkedin.com/in/loghman-barari-13095724/)
