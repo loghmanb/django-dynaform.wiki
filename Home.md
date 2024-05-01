@@ -1,4 +1,4 @@
-# Managing Dynamic Database Table Definitions in Django with Versioning: A Solution with django-dynaform Library
+# [django-dynaform](https://pypi.org/project/django-dynaform/) ![PyPI](https://img.shields.io/pypi/v/django-dynaform?label=django-dynaform)
 
 ## Introduction
 In Django web development, managing dynamic database table definitions can be a challenging task, especially when it comes to ensuring consistency and versioning. One innovative solution to this problem is the use of [django-dynaform](https://pypi.org/project/django-dynaform/) library, which introduces a two-table structure for defining table structures and data in Django applications. This approach offers flexibility and agility, allowing developers to adapt to changing requirements without the need to create separate tables for temporary data.
